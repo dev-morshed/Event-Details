@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>StellarPulse</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #10061e;
+            color: white;
+            font-family: 'Roboto', sans-serif;
+        }
+        .font-orbitron {
+            font-family: 'Orbitron', sans-serif;
+        }
+        .text-glow {
+            text-shadow: 0 0 8px rgba(188, 114, 255, 0.8), 0 0 20px rgba(188, 114, 255, 0.5);
+        }
+        .bg-gradient-purple-deep {
+            background: linear-gradient(180deg, #10061e 0%, #2a1a4a 100%);
+        }
+        .btn-primary {
+            background-color: #8A2BE2;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #9932CC;
+        }
+        .btn-secondary {
+            border: 1px solid #8A2BE2;
+            color: #8A2BE2;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background-color: #8A2BE2;
+            color: white;
+        }
+        .card-bg {
+            background-color: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gradient-purple-deep">
+  <header class="absolute top-0 left-0 right-0 z-10 py-6 px-10">
+    <div class="container mx-auto flex justify-between items-center">
+
+      <!-- Logo (Text with link) -->
+    <h1>
+  <a href="/" class="block">
+    <img src="https://i.postimg.cc/SNn0BHMJ/Logo-V2-White-1.png" alt="Stellarpulse Logo" class="h-12 drop-shadow-md">
+  </a>
+</h1>
+
+
+      <!-- Navigation Placeholder (You can add links here) -->
+      <nav class="hidden md:flex space-x-8 text-lg text-white">
+        <!-- Example links -->
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#services" class="hover:underline">Services</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+</body>
+<!-- 
+<nav class="hidden md:flex space-x-8 text-lg">
+
+<a class="hover:text-purple-400" href="#">Home</a>
+<a class="hover:text-purple-400" href="#">Event</a>
+<a class="hover:text-purple-400" href="#">Lineup</a>
+<a class="hover:text-purple-400" href="#">About</a>
+<a class="hover:text-purple-400" href="#">Contact</a>
+</nav> -->
+</div>
+</header>
+<main>
+<!-- <section class="relative h-screen flex items-center justify-center text-center bg-cover bg-center" style="background-image: url('https://placehold.co/1920x1080/10061e/ffffff?text=Abstract+Cosmic+Background');">
+<div class="absolute inset-0 bg-black opacity-50"></div>
+<div class="relative z-10">
+<h2 class="text-6xl md:text-8xl font-orbitron font-bold text-glow">STELLAR</h2>
+<p class="text-xl md:text-2xl mt-2">Welcome to Stellarpulse</p>
+</div>
+</section> -->
+
+
+<section 
+  class="relative min-h-screen bg-cover bg-center bg-no-repeat flex items-end px-4 py-20"
+  style="background-image: url('https://i.postimg.cc/Y9DgTv5G/Artwork-V1.jpg');"
+>
+  <div class="container mx-auto text-center text-white">
+    
+    <p class="text-purple-400 text-sm">*</p>
+    <h2 class="text-5xl md:text-7xl font-orbitron font-bold mt-2"></h2>
+    <p class="mt-4 text-xl">March 15, 2025 • Zurich, Switzerland</p>
+    
+    <div class="mt-10 flex flex-col md:flex-row gap-4 justify-center items-center">
+      <a class="btn-primary text-white font-bold py-3 px-8 rounded-lg text-lg bg-indigo-600 hover:bg-indigo-700 transition" href="#">Buy Tickets Now</a>
+      <a class="btn-secondary font-bold py-3 px-8 rounded-lg text-lg flex items-center gap-2 bg-white text-black hover:bg-gray-100 transition" href="#">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+          <path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+        </svg>
+        Watch Teaser
+      </a>
+    </div>
+
+    <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto">
+      <div class="bg-gray-800 bg-opacity-50 p-4 rounded-lg">
+        <p class="text-4xl font-bold font-orbitron">-183</p>
+        <p class="text-sm text-gray-400">DAYS</p>
+      </div>
+      <div class="bg-gray-800 bg-opacity-50 p-4 rounded-lg">
+        <p class="text-4xl font-bold font-orbitron">-22</p>
+        <p class="text-sm text-gray-400">HOURS</p>
+      </div>
+      <div class="bg-gray-800 bg-opacity-50 p-4 rounded-lg">
+        <p class="text-4xl font-bold font-orbitron">-33</p>
+        <p class="text-sm text-gray-400">MINUTES</p>
+      </div>
+      <div class="bg-gray-800 bg-opacity-50 p-4 rounded-lg">
+        <p class="text-4xl font-bold font-orbitron">-11</p>
+        <p class="text-sm text-gray-400">SECONDS</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</div>
+</section>
+<section class="py-20 px-4">
+<div class="container mx-auto">
+<h2 class="text-5xl font-orbitron font-bold text-center mb-12">Event Details</h2>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="card-bg p-8 rounded-2xl">
+<h3 class="text-2xl font-bold mb-6">Venue Information</h3>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<span class="material-icons text-purple-400 mt-1">place</span>
+<div>
+<p class="font-bold">Komplex 457</p>
+<p class="text-gray-400">Hohlstrasse 457, 8045 Zürich</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-icons text-purple-400 mt-1">schedule</span>
+<div>
+<p class="font-bold">22:00 - 06:00</p>
+<p class="text-gray-400">An 8-hour cosmic journey</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-icons text-purple-400 mt-1">confirmation_number</span>
+<div>
+<p class="font-bold">CHF 35 - 55</p>
+<p class="text-gray-400">Early birds available</p>
+</div>
+</li>
+</ul>
+</div>
+  <section class="details-section" style="background: #001f3f;">
+        
+  <section class="details-section text-center py-10">
+    <h2 class="text-3xl font-bold mb-6">Event Proposal Preview</h2>
+    <img src="https://i.postimg.cc/3RssgQ7k/Event.jpg" alt="Event Proposal Image" class="mx-auto max-w-full rounded-lg shadow-lg">
+</section>
+
+
+<!-- <div class="rounded-2xl overflow-hidden relative">
+<img alt="Map showing event location" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANyQag9ClDQPOAR7BSFQTP6mEIW0h3FuKTxrR_063cpylHWnNWDWWQAYtkuq1WGJWWWeq9DGjMun_I6Z_G8faNa9P-yLepdH8jrlz4UvaktUdw5U_aUuHvY74ecEiQ_4sN3Kqu1LP_fgLxd7WVIXQWQ4GoOf7YTNRmWrgyuyHK0AmGUW2NjOb8Sd7N0ACLNflvZlYuhSez9MNQdBDebIvuPL5Vf5CEAk8OyuFWFmfazG1FlKCEZ3YLWGmFi8C-uCvKyggD6S2XcRM"/>
+<a class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-purple-600 text-white py-2 px-4 rounded-lg flex items-center gap-2 hover:bg-purple-700" href="#">
+<span class="material-icons">directions</span> Get Directions
+                         </a>
+</div> -->
+</div>
+</div>
+</section>
+<section class="py-20 px-4">
+<div class="container mx-auto">
+<h2 class="text-5xl font-orbitron font-bold text-center mb-12">Stellar Lineup</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="card-bg p-8 rounded-2xl text-center">
+<div class="w-20 h-20 rounded-full bg-purple-600 flex items-center justify-center mx-auto mb-6">
+<span class="text-4xl font-orbitron font-bold">S3</span>
+</div>
+<h3 class="text-2xl font-bold"> Astral Frequency</h3>
+<p class="text-gray-400 mt-2">Berlin-based DJ known for ethereal techno and deep house soundscapes.</p>
+</div>
+<div class="card-bg p-8 rounded-2xl text-center">
+<div class="w-20 h-20 rounded-full bg-purple-600 flex items-center justify-center mx-auto mb-6">
+<span class="text-4xl font-orbitron font-bold">J2</span>
+</div>
+<h3 class="text-2xl font-bold">Quantum Pulse</h3>
+<p class="text-gray-400 mt-2">Swiss duo blending melodic techno with experimental electronic elements.</p>
+</div>
+<div class="card-bg p-8 rounded-2xl text-center">
+<div class="w-20 h-20 rounded-full bg-purple-600 flex items-center justify-center mx-auto mb-6">
+<span class="text-4xl font-orbitron font-bold">N11</span>
+</div>
+<h3 class="text-2xl font-bold">Nebula Storm</h3>
+<p class="text-gray-400 mt-2">International artist crafting immersive audio-visual journeys through sound.</p>
+</div>
+</div>
+<div class="mt-12 grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+<div class="card-bg p-6 rounded-2xl">
+<h3 class="text-xl font-bold mb-4">Performing Artists</h3>
+<ul class="space-y-2">
+<li class="flex justify-between text-gray-300"><span>Cosmic Drift</span> <span>23:00 - 00:30</span></li>
+<li class="flex justify-between text-gray-300"><span>Astro Glide</span> <span>00:30 - 02:00</span></li>
+<li class="flex justify-between text-gray-300"><span>Galactic Echo</span> <span>02:00 - 03:30</span></li>
+<li class="flex justify-between text-gray-300"><span>Stellar Voyager</span> <span>03:30 - 05:00</span></li>
+</ul>
+</div>
+<div class="card-bg p-6 rounded-2xl">
+<h3 class="text-xl font-bold mb-4">Event Highlights</h3>
+<ul class="space-y-2">
+<li class="flex items-center gap-3"><span class="material-icons text-purple-400">check</span> 360° LED Visual Experience</li>
+<li class="flex items-center gap-3"><span class="material-icons text-purple-400">check</span> Immersive Sound Design</li>
+<li class="flex items-center gap-3"><span class="material-icons text-purple-400">check</span> Live Stream Available</li>
+<li class="flex items-center gap-3"><span class="material-icons text-purple-400">check</span> Chill-out zones &amp; bars</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4">
+<div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-5xl font-orbitron font-bold">About Stellarpulse</h2>
+<p class="mt-6 text-gray-300 leading-relaxed">Stellarpulse is a Swiss non-profit collective dedicated to curating unique music and art experiences. We believe in the power of sound to connect, inspire, and elevate. Our events are a journey through the cosmos, where cutting-edge electronic music and stunning visuals transport audiences on cosmic journeys through sound and space.</p>
+<p class="mt-4 text-gray-300 leading-relaxed">Founded in 2019, our mission is to create immersive environments that foster a sense of community and consciousness expansion. Each event is a unique chapter in our story, a testament to our passion for art that connects people with the infinite possibilities of electronic music.</p>
+<div class="mt-8 grid grid-cols-3 gap-4 text-center">
+<div>
+<p class="text-4xl font-bold text-purple-400">25+</p>
+<p class="text-gray-400">Events</p>
+</div>
+<div>
+<p class="text-4xl font-bold text-purple-400">15k+</p>
+<p class="text-gray-400">Guests</p>
+</div>
+<div>
+<p class="text-4xl font-bold text-purple-400">100+</p>
+<p class="text-gray-400">Artists</p>
+</div>
+</div>
+</div>
+<div>
+<img alt="A group of people smiling together" class="rounded-2xl shadow-2xl shadow-purple-900/50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZJiwnriGNpS0xooJN9pJJDYQd0ySz2Mufj4TyfeAxfNYlVZx10K4lRrQV3Dd25XZyperBADR7ihcviR8WEMuQWoGC3qAHgizpk-c5OqKaFL4EyRp02Tj57HQWKZ0XWHVEdSR49_tqfEepEuZvyZQ592Ui3HPQ6WJx73tjn8CAf2Yqx5ScQzUlPlfYHwn95O9xkJlLGKihWwkhle2-4-qT6XIrcU0fq_7kkvd4R7zTVNsuZkpJwppRMdOD2Tp9g56wFCpadvOb1Iw"/>
+</div>
+</div>
+</section>
+<section class="py-20 px-4">
+<div class="container mx-auto">
+<h2 class="text-5xl font-orbitron font-bold text-center mb-12">Get in Touch</h2>
+<div class="grid md:grid-cols-2 gap-12">
+<div>
+<h3 class="text-2xl font-bold">Connect With Us</h3>
+<p class="mt-4 text-gray-400">info@stellarpulse.ch</p>
+<p class="mt-1 text-gray-400">+41 44 123 4567</p>
+<div class="mt-6 flex space-x-4">
+<a class="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center hover:bg-purple-700" href="#"><img alt="Facebook icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj7CyHalWoQfXuhU4QZE80TqQTor500fA15TTapYToodsAIvrg9jtuEAuvtpz-i9dPeuhi6yqr-xOXnzVMuYBXARHyNj_tZECmvxmGRY1CgwKYh96VwBd9EGavVajHkNR8u2YdpfBvSGLkp5xG27ClRsxjmGBNbXKriUUjifh35GkIJpQ7n82gSr592RdTyV6lrlWXAjFVK4UkRPoOijWhqdulUIdvloWif8CpJM4ZOY9yBKE6qbotvH-EJ9Ef5PdHzgiUGHo6Bwk"/></a>
+<a class="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center hover:bg-purple-700" href="#"><img alt="Instagram icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBCYK3zZ50ntB02EQcFDRxWSFqCP2DnHROoxqBbnH5YiZa0HKda5NSYqWuLBOdYPPf7AjKx1tzOXqk8xN9Ew1f-omTdHjEbFdYA9AVH440ouCgo0_wn_ub5Xpvt5PCwm1J_y9nD3ustnUa_icsSG9u6MSlduyIjiV5F0CPM3GHXN61gz0-sUa4PjtGxlp-awcGjdKqm0bsK6YTl0GE7AdETMjbnOfo7gvF7ty8ve-UkBFQRN0w-5sUoDfG9ykvDb9LGW4NW7ZgdoI"/></a>
+<a class="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center hover:bg-purple-700" href="#"><img alt="Soundcloud icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG5HTH2kO9uFMIL-5jyM9Dqx1zPuEwTjzEQtH_9mWCbFgIMwbRAumPX4vwQnR19Nt5TGzV_ufPx4_X6wAv8HB4RUeNDcprdYWMNotmrjo1XxeCUqSsh3fQAHvTShTbyjOwrjWiT_DypcZKN9dS8TWKrpgiLyNzjHFuJuPX2sEqnhwCllAg-K_6MiohJJb8LUIvkL3z0fthrrkOmCLb9-Nhoo7TjNlZqy7tz1XoxF2OnuSXOuqgPU8KVjXbYmFk-zJfWFXrYCe5SUs"/></a>
+<a class="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center hover:bg-purple-700" href="#"><img alt="Youtube icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5DZfKTPy9IWAeB5-honYuVywrThTcm2WXHTZrk9hOb4vbaouxjB0JtkTFBcBv-FI4W5z1s9yvuRV7QNfuofwBV4C2QoSNjf5vBz62G7437s2ajeTHKsL92B2xi-65tDsdvA2kkeWmXA5d0amTT_XN7yAPKedZKoIyLNcUcsKZ5Yo5OssQ_DBPBdnZKTrhr2s9CjgQiobCFkL2aXVQSldLOI_uqnaN2dN6N8Uao51N3dxAr-mg3rkZQvk58QNticvhbszc1Q5Yd3w"/></a>
+</div>
+</div>
+<form class="space-y-4">
+<input class="w-full p-4 bg-gray-800 bg-opacity-50 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Your Name" type="text"/>
+<input class="w-full p-4 bg-gray-800 bg-opacity-50 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Your Email" type="email"/>
+<textarea class="w-full p-4 bg-gray-800 bg-opacity-50 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Your Message" rows="5"></textarea>
+<button class="w-full btn-primary text-white font-bold py-3 px-8 rounded-lg text-lg" type="submit">Send Message</button>
+</form>
+</div>
+<div class="mt-20 text-center max-w-2xl mx-auto">
+<h3 class="text-3xl font-bold font-orbitron">Join Our Cosmic Community</h3>
+<p class="mt-4 text-gray-400">Stay updated with our latest events and cosmic journeys. Enter your email.</p>
+<form class="mt-6 flex gap-2 justify-center">
+<input class="w-full max-w-md p-4 bg-gray-800 bg-opacity-50 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="you@cosmic.com" type="email"/>
+<button class="btn-primary text-white font-bold py-3 px-8 rounded-lg text-lg" type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="py-12 px-4 border-t border-gray-800">
+<div class="container mx-auto">
+<div class="grid md:grid-cols-4 gap-8 mb-8">
+<div>
+<h3 class="text-2xl font-orbitron font-bold">Stellarpulse</h3>
+<p class="mt-2 text-gray-400 text-sm">Curating cosmic journeys through immersive electronic music across Switzerland.</p>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-4">Quick Links</h4>
+<ul class="space-y-2 text-gray-400">
+<li><a class="hover:text-white" href="#">Home</a></li>
+<li><a class="hover:text-white" href="#">About</a></li>
+<li><a class="hover:text-white" href="#">Lineup</a></li>
+<li><a class="hover:text-white" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-4">Legal</h4>
+<ul class="space-y-2 text-gray-400">
+<li><a class="hover:text-white" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-white" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-4">Follow Us</h4>
+<div class="flex space-x-4">
+<a class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600" href="#"><img alt="Facebook icon" class="h-5 w-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlLpjA7nlCl2bwPFhkvncsB489w6Fm39KmfBmRsd74TUUiZELoRk7NXwb_soIp2_bniYciwwMnzC7C68wXfAzQfqApRxXrun8IWW6kdB0wqk7O9AiAY3VdqKZAK0EUG0AClX4s4cDDv6J4yclX3hlURJOJ2SWqdEbYLN4Vjz3psxWUYAIgD_0pKF5BHrP9fdnfH2mY1PN77RnJ83F7blq4NoaZ74dVjellVI5h0AxXZ7-Hy-6001VQ2E-qSPR_GBdB2SrBSwwO0Kg"/></a>
+<a class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600" href="#"><img alt="Instagram icon" class="h-5 w-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuriw2MwHOT9-yTo_7tcsx9T-bDp0ffhacTP7KO0yl66GAohLSRfXbUlx2vQ7FSmOqrmiMiDuLietXCR-KS73T3KS4pVApOZcN3Bs7clDy83G1eXVIzRA67vnyxs345F1dC2hN7VoFVIhqBA7ZXrhm8ExiCFMSkSaei2S3UezUaEa7n4XRvNN93WrpCm2G-wTCvvVUTX9-yQkQybr-difqM85RHAqHx_CgDldzNdwaLvBT9abOapFNHtcC-nZKWuwDqGqeZzUO9go"/></a>
+<a class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600" href="#"><img alt="Youtube icon" class="h-5 w-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdRu8zyULhso8QIB8JYF2w0oFRK0s23-DeLXwx0FjiZH_P-KgqGAOxtfAUgX8nNtTRsiWtRZRfhbj_3H9F9bEAm8F1NUUnhDIm6k0_0szduoOeO25gJqeZ-wgpGFEEHON0j8tFY86Ah-7Olo4hk_2uq-MKrToC5D16VRBEzEmk-uAwfq-2nMuG1kf_otv157U8cR4evJ2OYpMR2qSSlE49I7b15auB_sQeJN8Iw0qqpoAg80ePyrqId6nA8IHG1XSqwSJg2iRgVuw"/></a>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+<p>© 2025 Stellarpulse Collective. All rights reserved. | </p>
+<div class="flex items-center gap-2 mt-4 md:mt-0">
+<span>Powered by</span>
+<a class="flex items-center gap-1 font-bold text-white" href="#">
+<svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span>COSMOS</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+
+</body></html>
+
